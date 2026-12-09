@@ -1,0 +1,13 @@
+{
+  "name": "Nodwise",
+  "short_name": "Nodwise",
+  "description": "Düşün. Planla. Üret. — her adımda senin onayınla çalışan yapay zekâ kodlama asistanı.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#09090b",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

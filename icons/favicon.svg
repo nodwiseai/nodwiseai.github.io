@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="4 4 92 92"><defs>
+  <linearGradient id="nwG" gradientUnits="userSpaceOnUse" x1="6" y1="60" x2="96" y2="40">
+    <stop offset="0" stop-color="#ffffff"/><stop offset=".38" stop-color="#e4e4e7"/><stop offset=".62" stop-color="#c4c4cc"/><stop offset="1" stop-color="#8e8e97"/>
+  </linearGradient>
+  <linearGradient id="nwH" gradientUnits="userSpaceOnUse" x1="0" y1="21.5" x2="0" y2="78.5">
+    <stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="nwT" gradientUnits="userSpaceOnUse" x1="30" y1="78" x2="62" y2="48">
+    <stop offset="0" stop-color="#a1a1aa"/><stop offset="1" stop-color="#71717a"/>
+  </linearGradient>
+  <clipPath id="nwC"><rect x="0" y="21.500" width="100" height="57.000"/></clipPath>
+  <clipPath id="nwTC"><path d="M42.500 54.000 L29.638 78.500 L60.500 78.500 L60.500 70.000 Z"/></clipPath></defs>
+  <g clip-path="url(#nwC)">
+    <path d="M42.500 54.000 L29.638 78.500 L60.500 78.500 L60.500 70.000 Z" fill="url(#nwT)"/>
+    <path d="M39.500 33.2 L60.500 73.2" clip-path="url(#nwTC)" stroke="#18181b" stroke-opacity=".75" stroke-width="17.0" fill="none"/>
+    <path d="M12.200 82.000 L39.500 30.0 L60.500 70.0 L87.800 18.000" fill="none" stroke="url(#nwG)" stroke-width="17.0" stroke-linejoin="round"/>
+    <path d="M12.200 82.000 L39.500 30.0 L60.500 70.0 L87.800 18.000" fill="none" stroke="url(#nwH)" stroke-width="17.0" stroke-linejoin="round"/>
+  </g></svg>
